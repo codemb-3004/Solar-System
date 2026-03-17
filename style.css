@@ -1,0 +1,92 @@
+body{
+    margin:0;
+    background-image:url('https://imgs.search.brave.com/_GYPnJP_jeqCzQWL5Gi2JbtsDMhFnmd745QK5uGOkLU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvc3Rh/cnMtaW4tc3BhY2Ut/cGljdHVyZXMtNjgw/MnpleG04bmIxaW9u/My5qcGc');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    /* overflow:hidden; */
+}
+
+.solar-system{
+    position:relative;
+    width:90vmin;
+    height:90vmin;
+}
+
+.sun{
+    width:90px;
+    height:90px;
+    background-image:url("https://static.vecteezy.com/system/resources/thumbnails/040/325/662/small_2x/ai-generated-round-sun-isolated-on-transparent-background-free-png.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    border-radius:50%;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.orbit{
+    position:absolute;
+    border:1px dashed lightgrey;
+    border-radius:50%;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.planet{
+    position:absolute;
+    top:-8px;
+    left:50%;
+    transform:translateX(-50%);
+    border-radius:50%;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+/* Mercury */
+.mercury-orbit{width:16%;height:16%;animation:spin 4s linear infinite;}
+.mercury{width:10px;height:10px;background-image:url('https://imgs.search.brave.com/FRP9sUc3WEniK8_6BO9hxJYd07Phx4VVRGbEUBDIfvI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTEv/NzU0LzAwNi9zbWFs/bC9wbGFuZXQtbWVy/Y3VyeS1pc29sYXRl/ZC1vbi10cmFuc3Bh/cmVudC1iYWNrZ3Jv/dW5kLXBuZy5wbmc');}
+
+/* Venus */
+.venus-orbit{width:24%;height:24%;animation:spin 7s linear infinite;}
+.venus{width:14px;height:14px;background-image:url('https://imgs.search.brave.com/vkrtaJCXO5mU0xTm2tWCkFZJCz37kTDW-qNS1qHNqOc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wNy5o/aWNsaXBhcnQuY29t/L3ByZXZpZXcvNzM0/LzQ3LzYxNS9lYXJ0/aC12ZW51cy1wbGFu/ZXQtanVwaXRlci1t/YXJzLXNvbGFyLXN5/c3RlbS10aHVtYm5h/aWwuanBn');}
+
+/* Earth */
+.earth-orbit{width:32%;height:32%;animation:spin 10s linear infinite;}
+.earth{width: 16px;height: 16px;background-image:url('https://imgs.search.brave.com/CBPeHaMvEolR7zzn3DpL5ByEcmNCLDeFigJIDZVY5cs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTEv/NzE2LzU3My9zbWFs/bC9lYXJ0aC1nbG9i/ZS1tb2RlbC1pc29s/YXRlZC1vbi10cmFu/c3BhcmVudC1iYWNr/Z3JvdW5kLXBuZy5w/bmc');}
+
+/* Mars */
+.mars-orbit{width:40%;height:40%;animation:spin 15s linear infinite;}
+.mars{width: 14px;height: 14px;background-image:url('https://imgs.search.brave.com/uVBGIguNrMgcJL_Hi3EaYLw6_-dxJkuJ97JFheOvX2A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNDkv/NTE0Lzc2Mi9zbWFs/bC9tYXJzLWdsb2Jl/LWNsb3NlLXVwLXRy/YW5zcGFyZW50LXBu/Zy5wbmc');}
+
+/* Jupiter */
+.jupiter-orbit{width:50%;height:50%;animation:spin 25s linear infinite;}
+.jupiter{width:30px;height:30px;background-image:url('https://imgs.search.brave.com/2D-zyYCsfT-BJSRFYwq-s65l0_8-j9zPBwon-EoVnCU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbmcu/cG5ndHJlZS5jb20v/cG5nLXZlY3Rvci8y/MDI0MDkxOC9vdXJt/aWQvcG5ndHJlZS1q/dXBpdGVyLXBsYW5l/dC10cmFuc3BhcmVu/dC1wbmctaW1hZ2Vf/MTM4NjE5MzEucG5n');}
+
+/* Saturn */
+.saturn-orbit{width:60%;height:60%;animation:spin 35s linear infinite;}
+.saturn{width:26px;height:26px;background-image:url('https://imgs.search.brave.com/I_a3ruTgmnqtlsn42Feu9dxTRJrLWATvLCicvx_Bc9U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMDgv/NTA3LzA2Mi9zbWFs/bC8zZC1jYXJ0b29u/LXBsYW5ldC1zYXR1/cm4tcGxhbmV0LXdp/dGgtcmluZ3MtM2Qt/aWxsdXN0cmF0aW9u/LTNkLXJlbmRlci1w/bmcucG5n');}
+
+/* Uranus */
+.uranus-orbit{width:70%;height:70%;animation:spin 45s linear infinite;}
+.uranus{width:20px;height:20px;background-image:url('https://imgs.search.brave.com/2_1DdPRW1tHwlxB0kwj6dK66JV8QjY25xKsjkMfqDUw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTUv/NDUzLzg5OS9zbWFs/bC9wbGFuZXQtdXJh/bnVzLXdpdGgtdmli/cmFudC1ibHVlLWh1/ZXMtaXNvbGF0ZWQt/b24tdHJhbnNwYXJl/bnQtYmFja2dyb3Vu/ZC1mcmVlLXBuZy5w/bmc');}
+
+/* Neptune */
+.neptune-orbit{width:80%;height:80%;animation:spin 60s linear infinite;}
+.neptune{width:20px;height:20px;background-image:url('https://imgs.search.brave.com/RQ5V0KQCo-hqoY6o2tWSafslFndMFEDUSGW9dyWxV0g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjUv/OTg0Lzg3Ni9zbWFs/bC9uZXB0dW5lLXBs/YW5ldC1zcGFjZS1p/c29sYXRlZC1hdC10/cmFuc3BhcmVudC1i/YWNrZ3JvdW5kLXBu/Zy5wbmc');}
+
+@keyframes spin{
+    from{
+        transform:translate(-50%,-50%) rotate(0deg);
+    }
+    to{
+        transform:translate(-50%,-50%) rotate(360deg);
+    }
+}
